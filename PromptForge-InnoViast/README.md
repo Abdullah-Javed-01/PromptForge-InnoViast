@@ -324,25 +324,29 @@ Build a responsive portfolio website for a software developer using React.
 
 ## Home
 
-*(Add screenshot here)*
+<img width="442" height="637" alt="Home Page" src="https://github.com/user-attachments/assets/96ba4959-b645-4a66-af07-e8aee169fde9" />
+
 
 ---
 
 ## Prompt Generation
 
-*(Add screenshot here)*
+<img width="427" height="812" alt="Prompt Generated" src="https://github.com/user-attachments/assets/36f429ec-3de4-43be-b692-9aa7d5ba9156" />
+
 
 ---
 
-## Prompt Intelligence
+## Edited Intelligence
 
-*(Add screenshot here)*
+<img width="456" height="826" alt="Edited Prompt" src="https://github.com/user-attachments/assets/88b98b5e-c4bd-4039-bc62-a319eb63572c" />
+
 
 ---
 
 ## Saved Prompts
 
-*(Add screenshot here)*
+<img width="450" height="346" alt="Save Prompt" src="https://github.com/user-attachments/assets/bb93a835-a632-416d-bb32-618d46b86c43" />
+
 
 ---
 
