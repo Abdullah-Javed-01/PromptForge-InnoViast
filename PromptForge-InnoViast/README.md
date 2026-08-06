@@ -217,7 +217,7 @@ PromptForge-InnoViast/
 ## 1 Clone Repository
 
 ```bash
-git clone https://github.com/YourUsername/PromptForge-InnoViast.git
+git clone https://github.com/Abdullah-Javed-01/PromptForge-InnoViast.git
 ```
 
 ---
